@@ -69,7 +69,7 @@ const Home = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-black"
-              href="https://www.instagram.com/vaishnavvv_25/"
+              href="https://www.instagram.com/vaishnav7_030/"
             >
               <FaInstagramSquare />
             </a>
